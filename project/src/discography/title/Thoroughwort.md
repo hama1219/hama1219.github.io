@@ -1,0 +1,27 @@
+# Thoroughwort.html
+
+- IMAGE_FILE_NAME=Thoroughwort.png
+- TITLE=Thoroughwort
+- EVENT_DATE=2026.12.30（水）
+- EVENT_NAME=コミックマーケット109
+- PRICE=￥1000
+- SHOP_URL_MELLON=https://www.melonbooks.co.jp/detail/detail.php?product_id=4046319
+- SHOP_LINK_TEXT_MELLON=<img src="../assets/logo.png" />
+- SHOP_URL_BOOTH={NULL}
+- SHOP_LINK_TEXT_BOOTH={NULL}
+- TRACK_TITLE_1=Marguerite
+- TRACK_SOURCE_1=欲深き霊魂
+- TRACK_TITLE_2=Crassulaceae
+- TRACK_SOURCE_2=死霊の夜桜
+- TRACK_TITLE_3=Rhododendron
+- TRACK_SOURCE_3=ゴーストリード
+- TRACK_TITLE_4=Bletilla
+- TRACK_SOURCE_4=古きユアンシェン
+- TRACK_TITLE_5=Pink geranium
+- TRACK_SOURCE_5=小さな欲望の星空
+- TRACK_TITLE_6=Doublefile Viburnum
+- TRACK_SOURCE_6=夢殿大祀廟
+- TRACK_TITLE_7=Blue Spirea
+- TRACK_SOURCE_7=聖徳伝説
+- TRACK_TITLE_8=Thoroughwort
+- TRACK_SOURCE_8=デザイアドリーム
